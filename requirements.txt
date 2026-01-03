@@ -28,7 +28,7 @@ numpy==1.19.5
 pandas==1.1.5
 pandas-ta==0.3.14b0
 Pillow==8.4.0
-protobuf==3.19.1
+protobuf==4.25.8
 pybit==1.3.2
 pydash==5.1.0
 pyparsing==3.0.6
